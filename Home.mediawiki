@@ -1,1 +1,3 @@
 Welcome to the Cloud-Tasks-API wiki!
+
+[[https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg]]
