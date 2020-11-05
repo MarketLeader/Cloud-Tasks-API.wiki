@@ -1,6 +1,6 @@
 # Cloud Task API
 
-You are on the **[[wiki|Home]]** of our **repo**
+You are on the **[[wiki|#]]** of our **repo**
 
 [![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
 
